@@ -2,7 +2,7 @@
 
 ## 1. The title
 **ELOC(Estimate Level Of Contribution)**
- ![subject](https://blog.naver.com/hig97/221388228070)
+![hi](https://blog.naver.com/hig97/221388228070)
 ## 2. Main goal
 >* We aim to create a program for smooth operation and communication at the time of Term Project, not the existing simple chat program.
 >* By providing some conditions through the program, we measure the contribution of team members to the project and prevent the FREE RIDERs by letting them know how much each team member participated at the end of the project.
