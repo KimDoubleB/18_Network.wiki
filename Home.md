@@ -12,30 +12,8 @@ When we do a group project, we can use ELOC to measure the user's contribution t
 
 ## [4. Contents](https://github.com/KimDoubleB/18_Network/wiki/4.-Contents)
 
-## 5. Required technology for implementation
+## [5. Required technology for implementation](https://github.com/KimDoubleB/18_Network/wiki/5.-Required-technology-for-implementation)
 
- ### Client
-* Sign up client account
-* Chatting 
-* Crate/Delete project
-
- ### Server
-* #### Calculate contribution
-In the database, the total chat log for each project measures the contribution by taking into account the total number of links, the number of chats and the number of codes uploaded.
-  
-* #### Manage your chat history
-It has all the chat logs in the database, so users can see the past history when they connect at any time.
-
- ### Database
-#### Manage table
-* User information
-- By specifying the ID as the primary key, ID duplication is prevented in the database at the time of member registration.
-- Organize table by ID(primary key), password and name.
-* Project information
--  Organize tables by Project number(Primary key), deadline, role and team member name(foreign key)
-
-#### Interworking with Java (with JDBC)
- 
 ## 6. Key features
 - Specialized chatting program on group assignment which can complete assignment more easily than before.
 - Create additional chatting window on  the currently open chat window easily and don’t need to back for creating new chat window like other chat applications
