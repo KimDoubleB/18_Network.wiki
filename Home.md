@@ -10,7 +10,7 @@ ELOC(Estimate Level Of Contribution)
 ## 3. Brief description of project
 When we do a group project, we can use ELOC to measure the user's contribution to the team member from the moment the project room is created to the moment it ends. All activities are graded to measure fair and equitable objective contributions.
 
-[### 4. Contents](https://github.com/KimDoubleB/18_Network/wiki/4.-Contents)
+## [4. Contents](https://github.com/KimDoubleB/18_Network/wiki/4.-Contents)
 
 ## 5. Required technology for implementation
 
