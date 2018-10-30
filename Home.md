@@ -1,7 +1,7 @@
 # [Software department] Network final proposal
 
 ## 1. The title
-ELOC(Estimate Level Of Contribution)
+**ELOC(Estimate Level Of Contribution)**
  
 ## 2. Main goal
 * We aim to create a program for smooth operation and communication at the time of Term Project, not the existing simple chat program.
