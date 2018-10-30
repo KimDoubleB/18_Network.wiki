@@ -17,14 +17,8 @@ When we do a group project, we can use ELOC to measure the user's contribution t
 ## [6. Key features](https://github.com/KimDoubleB/18_Network/wiki/6.-Key-features)
 
 
-## 7. Member information & roles
- All member should to handle java,DB (JDBC) but, 
- - 201434076 Kang beong hyun/ improve GUI components
- - 201434091 Kim bo bae/ Optimization overall  JAVA code
- - 201631513 Hwang byung hoon/ Attach additional function and beta-test
- - 201735862 Lee ye seul/  Optimization overall  SQL
- - 201735878 Jung ju hwan/ Server manager
-	
+## [7. Member information & roles](https://github.com/KimDoubleB/18_Network/wiki/7.-Member-information-&-roles)
+
  
 ## 8. Timeline
 
