@@ -16,4 +16,4 @@
 ## [6. Key features](https://github.com/KimDoubleB/18_Network/wiki/6.-Key-features)
 
 
-## [7. Member information & Timeline](https://github.com/KimDoubleB/18_Network/wiki/7.-Member-information-&-roles)
+## [7. Member information & Timeline](https://github.com/KimDoubleB/18_Network/wiki/7.-Member-information-&-Timeline)
