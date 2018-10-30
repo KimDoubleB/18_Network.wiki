@@ -17,28 +17,4 @@ When we do a group project, we can use ELOC to measure the user's contribution t
 ## [6. Key features](https://github.com/KimDoubleB/18_Network/wiki/6.-Key-features)
 
 
-## [7. Member information & roles](https://github.com/KimDoubleB/18_Network/wiki/7.-Member-information-&-roles)
-
- 
-## 8. Timeline
-
-10/30
-(1 week)
-Project Proposal upload in Wiki page
-2 week
-Create base chatting program
-(Using  java socket)
-3 week
-Interlink java with DB.
-(Using java JDBC and 1 PC responsible for server and DB)
-4 week
-Add bounded function(Auto-sending-email-to professor,contributing system,role chat,whisper,filtering)
-5 week
-Add function(if possible)(Event handler,Upload File,memorize log time)
-6 week
-Optimization and Improve GUI for visualization
-12/13
-(7 week)
-Final Presentation
-
-
+## [7. Member information & Timeline](https://github.com/KimDoubleB/18_Network/wiki/7.-Member-information-&-roles)
