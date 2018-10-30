@@ -14,11 +14,8 @@ When we do a group project, we can use ELOC to measure the user's contribution t
 
 ## [5. Required technology for implementation](https://github.com/KimDoubleB/18_Network/wiki/5.-Required-technology-for-implementation)
 
-## 6. Key features
-- Specialized chatting program on group assignment which can complete assignment more easily than before.
-- Create additional chatting window on  the currently open chat window easily and don’t need to back for creating new chat window like other chat applications
-- Auto-send assignment result to professor and don’t need to worry about uploading.
-- Make clean chat circumstance by filtering swear word.
+## [6. Key features](https://github.com/KimDoubleB/18_Network/wiki/6.-Key-features)
+
 
 ## 7. Member information & roles
  All member should to handle java,DB (JDBC) but, 
