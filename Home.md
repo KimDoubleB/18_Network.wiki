@@ -11,7 +11,7 @@
 
 ## [4. Contents](https://github.com/KimDoubleB/18_Network/wiki/4.-Contents)
 
-## [5. Required technology for implementation](https://github.com/KimDoubleB/18_Network/wiki/5.-Required-technology-for-implementation)
+## [5. Usedtechnology for implementation](https://github.com/KimDoubleB/18_Network/wiki/5.-Used-technology-for-implementation)
 
 ## [6. Key features](https://github.com/KimDoubleB/18_Network/wiki/6.-Key-features)
 
