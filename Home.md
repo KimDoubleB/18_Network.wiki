@@ -20,3 +20,6 @@
 
 
 ## [7. Member information & Timeline](https://github.com/KimDoubleB/18_Network/wiki/7.-Member-information-&-Timeline)
+
+### Demo video
+https://www.youtube.com/watch?v=Y8alWb4A6lo&feature=youtu.be
