@@ -1,8 +1,8 @@
 # [Software department] Network final proposal
 ### 0. Server have to do before running.
-> -link 'mysql-connector-java-5.1.47-bin.jar' for JDBC and 'mail-1.4.7.jar' for mail
-> -create database 'network' using mysql
-> -connect image file for GUI
+> -link 'mysql-connector-java-5.1.47-bin.jar' for JDBC and 'mail-1.4.7.jar' for mail.
+> -create database 'network' using mysql.
+> -connect image file for GUI.
 ## 1. The title
 ![Hi](https://postfiles.pstatic.net/MjAxODEwMzBfMTM1/MDAxNTQwODk2NTM4NTgz.hM65PmNqMF-dTfFqTT4rbLvw_KlfkLP8nUOpPDyoXEAg.ZXBQ7ERqxm_j_Re1-74SFA-vcMMnM8Ww3BFf9vtK6ewg.PNG.hig97/image.png?type=w580)
 ## 2. Main goal
